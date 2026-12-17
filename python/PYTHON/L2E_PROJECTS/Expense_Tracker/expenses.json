@@ -1,0 +1,56 @@
+[
+   {
+      "category": "Food",
+      "amount": 400.0,
+      "description": "snack",
+      "id": "1"
+   },
+   {
+      "category": "Food",
+      "amount": 3000.0,
+      "description": "to eat",
+      "id": "2"
+   },
+   {
+      "category": "transport",
+      "amount": 500.0,
+      "description": "fare fare",
+      "id": "3"
+   },
+   {
+      "category": "alms",
+      "amount": 4.0,
+      "description": "alms",
+      "id": "4"
+   },
+   {
+      "category": "Health",
+      "amount": "3000",
+      "description": "check-up",
+      "id": "5"
+   },
+   {
+      "category": "funnn",
+      "amount": 400.0,
+      "description": "rr",
+      "id": "6"
+   },
+   {
+      "category": "Food",
+      "amount": "2000",
+      "description": "chicken",
+      "id": "7"
+   },
+   {
+      "category": "Book",
+      "amount": "4000",
+      "description": "Bought a book",
+      "id": "8"
+   },
+   {
+      "category": "transport",
+      "amount": "300",
+      "description": "tt",
+      "id": "9"
+   }
+]

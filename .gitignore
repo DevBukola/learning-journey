@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.next/
+bin/
+obj/
+__pycache__/
+.cache/
+coverage/
+.DS_Store

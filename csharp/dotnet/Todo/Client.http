@@ -1,0 +1,21 @@
+@url = http://localhost:5087
+###
+GET {{url}}/health
+###
+POST {{url}}/todos
+Content-Type: application/json
+
+{"title": "Pray", "done": true}
+{"title": "Dance", "done": false}
+###
+GET {{url}}/todos
+###
+PUT {{url}}/todos/1
+Content-Type: application/json
+
+{"title":"Clean", "done": false, "isCompleted": true}
+###
+DELETE {{url}}/todos/1
+
+GET {{url}}/hello
+###

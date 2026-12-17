@@ -1,0 +1,18 @@
+#input-wrapper {
+    padding: 0 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  @media (max-width: 768px) {
+    #input-wrapper {
+      padding: 0 20px;
+    }
+  }
+  
+  

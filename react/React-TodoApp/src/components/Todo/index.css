@@ -1,0 +1,125 @@
+.todo-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 10px;
+  min-height: fit-content;
+  box-sizing: border-box;
+}
+
+.todo {
+  background: #dde1e2;
+  width: 100%;
+  max-width: 600px;
+  color: #333;
+  padding: 20px;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.todo > h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.todo-tasks {
+  margin-bottom: 30px;
+}
+
+.input-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  flex: 1;
+  padding: 10px;
+  background: inherit;
+  border: 1px solid gray;
+  outline: none;
+  border-radius: 4px;
+  color: black;
+}
+
+.add-btn {
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  background: #00c9bd;
+  white-space: nowrap;
+}
+
+ul {
+  list-style: none;
+  margin-top: 10px;
+  padding: 0;
+}
+
+li {
+  color: white;
+}
+
+.list-wrapper,
+.done-task_list {
+  display: flex;
+  justify-content: space-between;
+  background: #2f2f2f;
+  padding: 6px;
+  border-radius: 5px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.list-wrapper:hover,
+.done-task_list:hover {
+  transform: scale(1.02);
+}
+
+.done-task_list {
+  text-decoration: line-through;
+  text-decoration-color: green;
+}
+
+.cta-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.edit-btn {
+  color: #2196f3;
+}
+
+.delete-btn {
+  color: #f44336;
+}
+
+.complete-btn {
+  color: #4caf50;
+}
+
+.cta-icons button,
+.done-task_list button {
+  background: inherit;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .todo {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .input-wrapper {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+}
